@@ -27,13 +27,13 @@ For **real-time and full-stack roles**, start with [Cozy Creatures](https://gith
 
 The public projects demonstrate current implementation work. My professional experience provides the context for larger-scale delivery and leadership; these prototypes do not claim equivalent deployment scale.
 
-Most of my code is not public. Twenty-five years of it is employer-owned, and my larger independent projects are private, including a TikTok LIVE game platform built on a C# engine with eight pluggable game modules and TraceabilityMedCode, a code-native IEC 62304 / ISO 13485 traceability tool for medical device software. I can walk through private work in interviews.
+Most of my code is not public. Twenty-five years of it is employer-owned, and my larger independent projects are private, including a TikTok LIVE game platform built on a C# engine with eight pluggable game modules, a C# 2D engine targeting WebGPU for desktop and browser, and TraceabilityMedCode, a code-native IEC 62304 / ISO 13485 traceability tool for medical device software. I can walk through private work in interviews.
 
 ## How I work
 
 I use AI coding tools and document that assistance in commit history. My responsibility is system design, technical decisions, review, and verification. The case studies above show concrete failures and tradeoffs.
 
-[AI Engineering Conventions](https://github.com/JMRussas/ai-engineering-conventions) collects the practical process. [AI Engineering Research](https://github.com/JMRussas/ai-engineering-research) contains the companion practitioner writing, including *Faster Isn't Better*.
+[AI Engineering Conventions](https://github.com/JMRussas/ai-engineering-conventions) collects the practical process.
 
 Additional tools: [agent-bridge-mcp](https://github.com/JMRussas/agent-bridge-mcp), a durable mailbox and cross-machine source access for coding agents · [Ollama MCP](https://github.com/JMRussas/ollama-mcp) · [AI video compositing](https://github.com/JMRussas/ai-video-composite).
 
