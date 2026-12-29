@@ -39,4 +39,4 @@ Additional tools: [agent-bridge-mcp](https://github.com/JMRussas/agent-bridge-mc
 
 **Core stack:** C# / .NET · Python · TypeScript / React · SQLite · Docker · local inference · WebGPU.
 
-[LinkedIn](https://www.linkedin.com/in/justin-russas-7102a9/)
+[LinkedIn](https://www.linkedin.com/in/jmrussas/)
